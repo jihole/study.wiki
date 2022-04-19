@@ -16,5 +16,5 @@ Welcome to the study wiki!
  *용어2-1
 # 문서링크
 [Test] (https://github.com/jihole/study)
-[미생성 문서1] (https://github.com/jihole/wiki/미생성)
-[미생성 문서2] 
+*[미생성 문서1] (https://github.com/jihole/wiki/미생성)
+*[미생성 문서2] 
